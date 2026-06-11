@@ -1,0 +1,7 @@
+package figurasgeometricas;
+
+public interface IFigura {
+    double obtenerArea();
+    double obtenerVolumen();
+    String obtenerNombre();
+}
